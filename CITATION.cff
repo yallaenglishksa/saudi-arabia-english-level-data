@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "English level in Saudi Arabia: aggregated data from 1,192 placement tests"
+type: dataset
+authors:
+  - name: "Yalla English"
+    website: "https://yallaenglish.sa/"
+date-released: 2026-12-22
+license: CC-BY-4.0
+url: "https://yallaenglish.sa/blog/%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D8%B1%D9%82%D8%A7%D9%85-%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9"
+keywords:
+  - "English level"
+  - "Saudi Arabia"
+  - "CEFR"
+  - "placement test"
+  - "مستوى الإنجليزية في السعودية"
